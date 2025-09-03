@@ -89,7 +89,7 @@
                 // pilih operator & jalankan
                 if(array_key_exists($op, $ops)){
                     $hasil = $ops[$op]($a,$b);
-                    echo "Hasil: " . $hasil;
+                    echo "Hasil: " . $hasil;  
                 } else {
                     echo "Operator tidak valid!";
                 }
